@@ -15,7 +15,7 @@ React.js | Next.js | Tailwind CSS | HTML5 | CSS3
 **📱 App Development**  
 Flutter | Dart
 
-**📊 Data & Analytics**  
+**📊 Data & Analytics**
 Power BI | Data Analysis | Customer Analytics
 
 **⚙️ Programming Languages**
