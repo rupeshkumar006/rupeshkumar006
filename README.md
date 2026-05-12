@@ -15,6 +15,9 @@ React.js | Next.js | Tailwind CSS | HTML5 | CSS3
 **📱 App Development**  
 Flutter | Dart
 
+**📊 Data & Analytics**  
+Power BI | Data Analysis | Customer Analytics
+
 **⚙️ Programming Languages**
 Java | C++
 
@@ -25,7 +28,7 @@ REST APIs | JSON | Axios / Fetch | Async Data Fetching
 Data Structures | OOP | DBMS | Operating Systems | Computer Networks
 
 **🛠️ Tools & Technologies**
-Git | GitHub | Postman | VS Code | Docker
+Git | GitHub | Postman | VS Code | Docker | Power BI | Figma
 
 ---
 
