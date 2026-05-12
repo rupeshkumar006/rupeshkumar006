@@ -45,10 +45,6 @@ Git | GitHub | Postman | VS Code | Docker
 - Public dashboard for community transparency
 - Built with Flutter & Dart
 
-**🎫 Help Desk Ticketing System**
-- Ticketing system for managing support requests
-- Built with CSS for a clean UI
-
 ---
 
 ## 🌐 Connect with Me
