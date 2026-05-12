@@ -10,24 +10,30 @@ I enjoy building modern, scalable web applications and exploring technologies re
 ## 🚀 Tech Stack
 
 **💻 Frontend Development**  
+
 React.js | Next.js | Tailwind CSS | HTML5 | CSS3
 
 **📱 App Development**  
+
 Flutter | Dart
 
 **📊 Data & Analytics**
 Power BI | Data Analysis | Customer Analytics
 
 **⚙️ Programming Languages**
+
 Java | C++
 
 **🔗 API & Web Development**
+
 REST APIs | JSON | Axios / Fetch | Async Data Fetching
 
 **🧠 Computer Science Fundamentals**
+
 Data Structures | OOP | DBMS | Operating Systems | Computer Networks
 
 **🛠️ Tools & Technologies**
+
 Git | GitHub | Postman | VS Code | Docker | Power BI | Figma
 
 ---
